@@ -34,6 +34,9 @@ De gebruiker van TuMi Mundo wil dat het mogelijk is om hun kind tweetalig op te 
 <img src= "https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/fc502071-5fd8-4107-ac01-cceaa8136fe7" height= "200px">
 <img src= "https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/24badf6b-b3fb-4c31-94f2-456a82df263e" width= "500px">
 
+### Breakdownschets
+<img src= "https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/c64c04c6-0fd9-4b27-b2da-0f77be2b3b25" width= "500px">
+
 ### Debriefing antwoord
 <img src="https://i.imgur.com/zemEhrV.png](https://i.imgur.com/zemEhrV.png">
 
