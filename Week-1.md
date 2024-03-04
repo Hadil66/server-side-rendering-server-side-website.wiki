@@ -36,5 +36,6 @@ De gebruiker van TuMi Mundo wil dat het mogelijk is om hun kind tweetalig op te 
 
 ### Debriefing antwoord
 <img src="https://i.imgur.com/zemEhrV.png](https://i.imgur.com/zemEhrV.png">
+
 # Dinsdag 5 maart
 
