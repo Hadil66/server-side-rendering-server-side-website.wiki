@@ -29,4 +29,11 @@ De gebruiker van TuMi Mundo wil dat het mogelijk is om hun kind tweetalig op te 
 ### Debriefing 
 <img src="https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/e1f2fcf8-d906-4533-8a52-fa743e3eece9" width= "500px">
 
+## Ontwerpen
+### Meegegeven design
+<img src= "https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/fc502071-5fd8-4107-ac01-cceaa8136fe7" height= "200px">
+<img src= "https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/24badf6b-b3fb-4c31-94f2-456a82df263e" width= "500px">
+
+# Dinsdag 5 maart
 ### Debriefing antwoord
+
