@@ -1,1 +1,30 @@
-Welcome to the server-side-rendering-server-side-website wiki!
+# Maandag 4 maart
+## Definitions of done
+*  Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API
+*  Je website is online gepubliceerd
+*  Je hebt je proces bijgehouden in de Wiki
+*  Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren
+*  Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen
+*  Je toont aan dat je in de bouwfase verschillende server-side en client-side methoden en technieken hebt ingezet om het ontwerp te realiseren
+
+## Analyseren
+
+### User story 
+Het is de bedoeling om een website te maken waar de eindgebruikers in staat zijn om content van de methode af te kunnen spelen en die de onderzoekers in staat stelt om data te verzamelen om vanuit daar de progressie van de methode te kunnen analyseren. Ik heb hierbij deze user story bedacht:
+
+De gebruiker van TuMi Mundo wil dat het mogelijk is om hun kind tweetalig op te voeden doormiddel van de methodes af te spelen en de progressie te kunnen volgen van hun kind.
+
+### Team canvas
+<img src="https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/d985edf7-7324-4ee6-9abd-0c3669b8902e" width= "500px">
+
+### Team canvas
+<img src="https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/d985edf7-7324-4ee6-9abd-0c3669b8902e" width= "500px">
+
+### Briefing 
+#### Data content model
+<img src="https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/509c1f1a-7642-4b81-ba5f-966f2e448dc2" width= "500px">
+
+### Debriefing 
+<img src="https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/e1f2fcf8-d906-4533-8a52-fa743e3eece9" width= "500px">
+
+### Debriefing antwoord
