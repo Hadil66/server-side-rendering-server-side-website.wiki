@@ -42,5 +42,8 @@ De gebruiker van TuMi Mundo wil dat het mogelijk is om hun kind tweetalig op te 
 
 # Dinsdag 5 maart
 ## Bouwen
-#### [commit 1 ](https://github.com/Hadil24A/server-side-rendering-server-side-website/commit/e2987eb6ae0aea3b69fe71499089fcf4ab26a91c)
+#### [Commit 1 ](https://github.com/Hadil24A/server-side-rendering-server-side-website/commit/e2987eb6ae0aea3b69fe71499089fcf4ab26a91c)
 Ik heb de files toegevoegd met partials en een get route aangemaakt.
+
+#### [Commit 2](https://github.com/Hadil24A/server-side-rendering-server-side-website/commit/c3f784a52c024d5cb6a2ab7e8ba65c269182bc94)
+Verder heb ik dag 2 een image voor het achtergrond gebruikt en een menu button gemaakt die een dialog opent.
