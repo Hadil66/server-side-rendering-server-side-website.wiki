@@ -47,3 +47,8 @@ Ik heb de files toegevoegd met partials en een get route aangemaakt.
 
 #### [Commit 2](https://github.com/Hadil24A/server-side-rendering-server-side-website/commit/c3f784a52c024d5cb6a2ab7e8ba65c269182bc94)
 Verder heb ik dag 2 een image voor het achtergrond gebruikt en een menu button gemaakt die een dialog opent.
+
+# Woensdag  maart
+## Ontwerpen
+### UML Diagram
+<img src="https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/c4b887ee-4109-4c0c-89a0-92f1f3bfedc6" width="500px">
