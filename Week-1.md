@@ -52,3 +52,12 @@ Verder heb ik dag 2 een image voor het achtergrond gebruikt en een menu button g
 ## Ontwerpen
 ### UML Diagram
 <img src="https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/c4b887ee-4109-4c0c-89a0-92f1f3bfedc6" width="500px">
+
+***
+
+**To do woensdag 6 maart:**
+1. navigatie in partial
+1. active state for menu 
+1. /lessons met data
+
+***
