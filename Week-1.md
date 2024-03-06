@@ -60,5 +60,6 @@ Verder heb ik dag 2 een image voor het achtergrond gebruikt en een menu button g
 1. active state for menu 
 1. /lessons met data
 1. betere benaming bedenken
+1. :root aanmaken
 
 ***
