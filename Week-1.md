@@ -56,20 +56,20 @@ Verder heb ik dag 2 een image voor het achtergrond gebruikt en een menu button g
 ***
 
 **To do woensdag 6 maart:**
-1. navigatie in partial
-1. active state for menu 
-1. /lessons met data
-1. betere benaming bedenken
-1. :root aanmaken
+* ✅ navigatie in partial
+* ☐ active state for menu 
+* ☐ /lessons met data
+* ☐ betere benaming bedenken
+* ☐ :root aanmaken
 
 ***
 
 # Vrijdag 8 maart 
 ## Bouwen
 To do:
-* :root aanmaken
-* alle icons downloaden
-* error verbeteren 
+* ✅ :root aanmaken
+* ☐ alle icons downloaden
+* ☐ error verbeteren 
 
 <img src="https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/074662b5-909c-4fb9-b36f-4043fedff358" height="50px">
 
