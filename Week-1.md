@@ -68,6 +68,7 @@ Verder heb ik dag 2 een image voor het achtergrond gebruikt en een menu button g
 ## Bouwen
 To do:
 * :root aanmaken
+* alle icons downloaden
 * error verbeteren 
 
 <img src="https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/074662b5-909c-4fb9-b36f-4043fedff358" height="50px">
