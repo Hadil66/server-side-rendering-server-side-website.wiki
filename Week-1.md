@@ -17,14 +17,14 @@ De gebruiker van TuMi Mundo wil dat het mogelijk is om hun kind tweetalig op te 
 <img src="https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/d985edf7-7324-4ee6-9abd-0c3669b8902e" width= "500px">
 
 ### Briefing 
-#### Data content model
+**Data content model**
 <img src="https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/509c1f1a-7642-4b81-ba5f-966f2e448dc2" width= "500px">
 
-#### [Opdrachtomschrijfing](https://github.com/Hadil24A/server-side-rendering-server-side-website/blob/main/docs/INSTRUCTIONS.md)
+**[Opdrachtomschrijfing](https://github.com/Hadil24A/server-side-rendering-server-side-website/blob/main/docs/INSTRUCTIONS.md)**
 
-#### [Prototype design TuMi Mundo](https://www.figma.com/file/RDlD4etdXBvcOW9AAqueBz/TuMiMundo_FDND_Prototype?type=design&node-id=0-1&mode=design&t=GXG0QhL40kJuQcXe-0)
+**[Prototype design TuMi Mundo](https://www.figma.com/file/RDlD4etdXBvcOW9AAqueBz/TuMiMundo_FDND_Prototype?type=design&node-id=0-1&mode=design&t=GXG0QhL40kJuQcXe-0)**
 
-#### [Voorbereiding briefing](https://icthva-my.sharepoint.com/:w:/g/personal/s_ten_voorde_hva_nl/EddgojzDmDpGqcNMuQl7-vYBoZXvz2lpIGFdf79nmesKwQ?wdOrigin=TEAMS-MAGLEV.p2p_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1709549201212&web=1)
+**[Voorbereiding briefing](https://icthva-my.sharepoint.com/:w:/g/personal/s_ten_voorde_hva_nl/EddgojzDmDpGqcNMuQl7-vYBoZXvz2lpIGFdf79nmesKwQ?wdOrigin=TEAMS-MAGLEV.p2p_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1709549201212&web=1)**
 
 ### Debriefing 
 <img src="https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/e1f2fcf8-d906-4533-8a52-fa743e3eece9" width= "500px">
@@ -42,10 +42,10 @@ De gebruiker van TuMi Mundo wil dat het mogelijk is om hun kind tweetalig op te 
 
 # Dinsdag 5 maart
 ## Bouwen
-#### [Commit 1 ](https://github.com/Hadil24A/server-side-rendering-server-side-website/commit/e2987eb6ae0aea3b69fe71499089fcf4ab26a91c)
+**[Commit 1 ](https://github.com/Hadil24A/server-side-rendering-server-side-website/commit/e2987eb6ae0aea3b69fe71499089fcf4ab26a91c)**
 Ik heb de files toegevoegd met partials en een get route aangemaakt.
 
-#### [Commit 2](https://github.com/Hadil24A/server-side-rendering-server-side-website/commit/c3f784a52c024d5cb6a2ab7e8ba65c269182bc94)
+**[Commit 2](https://github.com/Hadil24A/server-side-rendering-server-side-website/commit/c3f784a52c024d5cb6a2ab7e8ba65c269182bc94)**
 Verder heb ik dag 2 een image voor het achtergrond gebruikt en een menu button gemaakt die een dialog opent.
 
 # Woensdag  maart
@@ -63,3 +63,12 @@ Verder heb ik dag 2 een image voor het achtergrond gebruikt en een menu button g
 1. :root aanmaken
 
 ***
+
+# Vrijdag 8 maart 
+## Bouwen
+To do:
+* :root aanmaken
+* error verbeteren 
+
+<img src="https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/074662b5-909c-4fb9-b36f-4043fedff358" height="50px">
+
