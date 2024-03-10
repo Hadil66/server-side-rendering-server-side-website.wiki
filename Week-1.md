@@ -81,8 +81,13 @@ To do:
 Ik heb meerdere errors ontdekt in de CSS, waardoor ik besloten heb opnieuw te beginnen met coderen.
 
 To do:
-* ✅ errors verbeteren 
-* ☐ alle icons downloaden
+* ✅ alle icons downloaden
 * ☐ error verbeteren 
 * ☐ active state for menu + padding 
-* ☐ /lessons met data
+* ✅ /lessons met data
+
+**[Commit 3](https://github.com/Hadil24A/server-side-rendering-server-side-website/commit/a71dd7e2d461789d7aeb327a32467f8d8df550d2)**
+
+Ik heb de routes in de server.js herschreven. 
+
+<img src= "https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/7c00848d-4b5b-46c6-87bb-4f2f27665bb9" width="500px">
