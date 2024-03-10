@@ -79,3 +79,10 @@ To do:
 
 ## Bouwen 
 Ik heb meerdere errors ontdekt in de CSS, waardoor ik besloten heb opnieuw te beginnen met coderen.
+
+To do:
+* ✅ errors verbeteren 
+* ☐ alle icons downloaden
+* ☐ error verbeteren 
+* ☐ active state for menu + padding 
+* ☐ /lessons met data
