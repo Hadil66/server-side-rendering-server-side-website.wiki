@@ -73,3 +73,9 @@ To do:
 
 <img src="https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/074662b5-909c-4fb9-b36f-4043fedff358" height="50px">
 
+# Zondag 10 maart
+## Ontwerpen
+<img src="https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/f678667d-0bd4-48d4-b9d3-432e0f600ac4" width="500px"> 
+
+## Bouwen 
+Ik heb meerdere errors ontdekt in de CSS, waardoor ik besloten heb opnieuw te beginnen met coderen.
