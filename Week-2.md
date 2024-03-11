@@ -1,6 +1,6 @@
 # Maandag 11 maart
 ## Bouwen
-To do:
+**To do:**
 * ✅ error verbeteren 
 * ✅ active state for menu + padding 
 * ☐ background image homepage
