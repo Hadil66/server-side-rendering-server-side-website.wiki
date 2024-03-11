@@ -6,6 +6,7 @@
 * ✅ background image homepage
 * ✅ liniear gradient in de :root
 * ☐ lessons page afmaken
+* ☐ placeholder image
 
 De :root voor de liniear gradient backgrounds deed het niet. Met behulp van deze [bron]( https://css-tricks.com/the-big-gotcha-with-custom-properties/) heb ik dat werkend gekregen. Ik heb de kleuren in de gradient als aparte variable in de root gezet. Vervolgens heb ik ze samen in in een andere variablele in een liniear gradient gezet.
 
