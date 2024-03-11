@@ -1,5 +1,5 @@
 # Maandag 11 maart
 ## Bouwen
 To do:
-* ☐ error verbeteren 
+* ✅ error verbeteren 
 * ☐ active state for menu + padding 
