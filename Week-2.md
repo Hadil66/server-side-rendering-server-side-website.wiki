@@ -22,4 +22,4 @@ Verder heb ik de background op de homepage een class gegeven waardoor ik maar 1 
 **To do:**
 * ☐ comments plaaten in de code
 * ☐ lessons page afmaken
-* ☐ placeholder image
+* ☐ placeholder image (mbv nieuwe uitleg Justus)
