@@ -15,3 +15,13 @@ De :root voor de liniear gradient backgrounds deed het niet. Met behulp van deze
 **[Commit 4](https://github.com/Hadil24A/server-side-rendering-server-side-website/commit/f5f46c45eed0207f9a0cacb6323ebec875a9652f)**
 
 Verder heb ik de background op de homepage een class gegeven waardoor ik maar 1 styelesheet hoef te gebruiken. Ook heb ik een active state aangemaakt voor het menu en de error verbeterd.
+
+
+.........................................
+
+# Dinsdag 12 maart
+## Bouwen
+**To do:**
+* ☐ comments plaaten in de code
+* ☐ lessons page afmaken
+* ☐ placeholder image
