@@ -23,3 +23,5 @@ Verder heb ik de background op de homepage een class gegeven waardoor ik maar 1 
 * ☐ comments plaaten in de code
 * ☐ lessons page afmaken
 * ☐ placeholder image (mbv nieuwe uitleg Justus)
+
+**[Commit 5](https://github.com/Hadil24A/server-side-rendering-server-side-website/commit/f87dfdb79a198b78596195047ff464069a1777ba)**
