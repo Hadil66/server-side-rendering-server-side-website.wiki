@@ -24,9 +24,23 @@ Verder heb ik de background op de homepage een class gegeven waardoor ik maar 1 
 * ✅ lessons page afmaken
 * ☐ placeholder image (mbv nieuwe uitleg Justus)
 
+## Ontwerpen
+<img src="https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/5e4a89e0-7b26-47ae-b87d-7f4f78243bba" width= "300px">
+
+## Bouwen
 **[Commit 5](https://github.com/Hadil24A/server-side-rendering-server-side-website/commit/f87dfdb79a198b78596195047ff464069a1777ba)**
 
 Ik heb de playlists en all stories gestyld. Voor de stories heb ik geprobeerd om een `grid` te gebruiken. 
 
+<img src="https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/87352883-13d4-4974-b45b-639595600366" width= "300px">
+<img src="https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/c6c30de9-6866-4302-b597-0350e53c2be9"width= "300px">
+<img src="https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/4c9ccdcf-7f08-4335-bbab-01775de9f61b" height= "300px">
 
-Dat is helaas niet gelukt, ik heb daarom een div geplaats en in de CSS flexbox gebruikt.
+
+Dat is helaas niet gelukt, ik heb daarom een [id ](https://github.com/Hadil24A/server-side-rendering-server-side-website/blob/e6749a740eb5d09fe13f319e1b431338960d6504/views/lessons.ejs#L42) geplaats en in de CSS [flexbox](https://github.com/Hadil24A/server-side-rendering-server-side-website/blob/e6749a740eb5d09fe13f319e1b431338960d6504/public/style.css#L368-L372) gebruikt.
+
+
+# Woensdag 13 maart
+## Bouwen 
+Ik heb kleine aanpassingen gemaakt en een route gemaakt voor de stories page.
+[Commit 6](https://github.com/Hadil24A/server-side-rendering-server-side-website/commit/e6749a740eb5d09fe13f319e1b431338960d6504)
