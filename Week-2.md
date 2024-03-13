@@ -20,8 +20,13 @@ Verder heb ik de background op de homepage een class gegeven waardoor ik maar 1 
 # Dinsdag 12 maart
 ## Bouwen
 **To do:**
-* ☐ comments plaaten in de code
-* ☐ lessons page afmaken
+* ✅ comments plaaten in de code
+* ✅ lessons page afmaken
 * ☐ placeholder image (mbv nieuwe uitleg Justus)
 
 **[Commit 5](https://github.com/Hadil24A/server-side-rendering-server-side-website/commit/f87dfdb79a198b78596195047ff464069a1777ba)**
+
+Ik heb de playlists en all stories gestyld. Voor de stories heb ik geprobeerd om een `grid` te gebruiken. 
+
+
+Dat is helaas niet gelukt, ik heb daarom een div geplaats en in de CSS flexbox gebruikt.
