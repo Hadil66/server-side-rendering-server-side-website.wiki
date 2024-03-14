@@ -44,3 +44,23 @@ Dat is helaas niet gelukt, ik heb daarom een [id ](https://github.com/Hadil24A/s
 ## Bouwen 
 Ik heb kleine aanpassingen gemaakt en een route gemaakt voor de stories page.
 [Commit 6](https://github.com/Hadil24A/server-side-rendering-server-side-website/commit/e6749a740eb5d09fe13f319e1b431338960d6504)
+
+# Donderdag 14 maart
+## Integreren
+[Live URL Tumi Mundo](https://server-side-rendering-server-side-website-f1zx.onrender.com/)
+
+## Sprint review met opdrachtgevers
+
+- shuffle button + sleep mode 
+- total playlist time
+- language bij playlist
+- groene listening button (learningfases) luisteren, woordjes leren, grammatica, woordenschat 
+- waarom playlist suggested
+- 
+
+- home page animeren
+- bij desktop stories naast elkaar ipv 1 story die heel breed is. op mobile onder elkaar
+- make a playlist in het begin
+- 
+
+**VOLGENDE SPRINTREVIEW 4-4 OM 10:00 UUR.**
