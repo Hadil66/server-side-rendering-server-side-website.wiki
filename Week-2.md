@@ -64,3 +64,11 @@ Ik heb kleine aanpassingen gemaakt en een route gemaakt voor de stories page.
 - 
 
 **VOLGENDE SPRINTREVIEW 4-4 OM 10:00 UUR.**
+
+**Todo:**
+* ☐ placeholder image (mbv nieuwe uitleg Justus)
+* ☐ sprint review
+* ☐ lay-out verbeteren
+* ☐ responsive maken
+* ☐ stories page
+* ☐ feedback verwerken en verbeteren 
