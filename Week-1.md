@@ -18,6 +18,7 @@ De gebruiker van TuMi Mundo wil dat het mogelijk is om hun kind tweetalig op te 
 
 ### Briefing 
 **Data content model**
+
 <img src="https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/509c1f1a-7642-4b81-ba5f-966f2e448dc2" width= "500px">
 
 **[Opdrachtomschrijfing](https://github.com/Hadil24A/server-side-rendering-server-side-website/blob/main/docs/INSTRUCTIONS.md)**
