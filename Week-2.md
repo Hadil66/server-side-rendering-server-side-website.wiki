@@ -76,3 +76,9 @@ Ik heb kleine aanpassingen gemaakt en een route gemaakt voor de stories page.
 * ☐ responsive maken
 * ☐ stories page
 * ☐ feedback verwerken en verbeteren 
+
+# Zondag 17 maart
+## Bouwen
+Mijn plan is om deze issues te sluiten.
+
+<img src="https://github.com/Hadil24A/server-side-rendering-server-side-website/assets/144008714/573f8f4b-9a82-426b-b42a-ba7f5a216733" height="500px">
